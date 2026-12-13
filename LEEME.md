@@ -7,14 +7,15 @@
 - `piezas.js`: copia de seguridad de las piezas. Solo se descarga si el CSV no se puede leer.
 - `og.jpg` y `og-en.jpg`: la imagen que sale al compartir el enlace en LinkedIn, WhatsApp o X.
 - `sitemap.xml`: el mapa del sitio para Google (sustituye al antiguo).
+- `CNAME`: le dice a GitHub que la web vive en saraibelled.com. No lo borres.
 
 Todos tienen que estar **en la misma carpeta**.
 
 ## Subirlo (repositorio `Saraibelled/porfolio`)
 
-1. Si quieres conservar el porfolio actual, crea una carpeta `version-2025/` y mueve ahí el `index.html` actual y su CSV. Así seguirá visible en `saraibelled.github.io/porfolio/version-2025/`.
+1. Si quieres conservar el porfolio actual, crea una carpeta `version-2025/` y mueve ahí el `index.html` actual y su CSV. Así seguirá visible en `saraibelled.com/version-2025/`.
 2. En la raíz del repositorio, usa **Add file → Upload files**, arrastra todos los archivos de la carpeta (`index.html`, `en.html`, `piezas_porfolio.csv`, `piezas.js`, `og.jpg`, `og-en.jpg` y `sitemap.xml`) y haz **Commit**.
-3. GitHub Pages ya está activado en ese repositorio. En uno o dos minutos el mar estará en **https://saraibelled.github.io/porfolio/**.
+3. GitHub Pages ya está activado en ese repositorio. En uno o dos minutos el mar estará en **https://saraibelled.com/**.
 
 > Si abres `index.html` con doble clic en tu ordenador, el navegador no deja leer el CSV y el mar usa la copia de `piezas.js`. En GitHub Pages lee siempre `piezas_porfolio.csv`, así que lo que cambies en el CSV es lo que se verá online. No hace falta actualizar `piezas.js` cada vez.
 
@@ -78,7 +79,7 @@ La página ya lleva título, descripción, vista previa para redes, datos estruc
 
 Para que Google la encuentre antes:
 
-1. Entra en **Google Search Console** (search.google.com/search-console) y añade la propiedad de tipo «Prefijo de URL» con `https://saraibelled.github.io/porfolio/`.
+1. Entra en **Google Search Console** (search.google.com/search-console) y añade la propiedad de tipo «Prefijo de URL» con `https://saraibelled.com/`.
 2. Para verificarla, elige «Etiqueta HTML», copia la línea `<meta name="google-site-verification" …>` y pásamela: la meto en la página.
 3. En **Sitemaps**, envía `sitemap.xml`.
 4. En **Inspección de URL**, pega la dirección del porfolio y pulsa «Solicitar indexación».
