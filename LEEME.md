@@ -2,18 +2,21 @@
 
 ## Archivos
 
-- `index.html`: el mar entero, con el diseño, la lógica, el móvil, el tesoro y la lista.
+- `index.html` y `en.html`: el mar entero en español y en inglés, comprimidos para que pesen poco.
 - `piezas_porfolio.csv`: tus piezas. El mar lee este archivo cada vez que alguien entra.
+- `piezas.js`: copia de seguridad de las piezas. Solo se descarga si el CSV no se puede leer.
+- `og.jpg` y `og-en.jpg`: la imagen que sale al compartir el enlace en LinkedIn, WhatsApp o X.
+- `sitemap.xml`: el mapa del sitio para Google (sustituye al antiguo).
 
-Los dos archivos tienen que estar **en la misma carpeta**.
+Todos tienen que estar **en la misma carpeta**.
 
 ## Subirlo (repositorio `Saraibelled/porfolio`)
 
 1. Si quieres conservar el porfolio actual, crea una carpeta `version-2025/` y mueve ahí el `index.html` actual y su CSV. Así seguirá visible en `saraibelled.github.io/porfolio/version-2025/`.
-2. En la raíz del repositorio, usa **Add file → Upload files**, arrastra `index.html` y `piezas_porfolio.csv` y haz **Commit**.
+2. En la raíz del repositorio, usa **Add file → Upload files**, arrastra todos los archivos de la carpeta (`index.html`, `en.html`, `piezas_porfolio.csv`, `piezas.js`, `og.jpg`, `og-en.jpg` y `sitemap.xml`) y haz **Commit**.
 3. GitHub Pages ya está activado en ese repositorio. En uno o dos minutos el mar estará en **https://saraibelled.github.io/porfolio/**.
 
-> Si abres `index.html` con doble clic en tu ordenador, el navegador no deja leer el CSV y el mar usa una copia de las piezas que va dentro de la propia página. En GitHub Pages lee siempre `piezas_porfolio.csv`, así que lo que cambies en el CSV es lo que se verá online. La copia interna solo sirve para verlo en local.
+> Si abres `index.html` con doble clic en tu ordenador, el navegador no deja leer el CSV y el mar usa la copia de `piezas.js`. En GitHub Pages lee siempre `piezas_porfolio.csv`, así que lo que cambies en el CSV es lo que se verá online. No hace falta actualizar `piezas.js` cada vez.
 
 ## Actualizarlo
 
@@ -68,3 +71,16 @@ Solo cuenta visitas en saraibelled.github.io (no cuando lo abres en local). No u
 - El botón ES / EN cambia de una página a otra y recuerda la elección. Si alguien entra con el navegador en otro idioma que no sea español, va directo a la versión inglesa.
 - Las botellas abiertas, la niebla y el mapa del tesoro se comparten entre las dos versiones.
 - Textos de las piezas en inglés: columnas `titulo_en`, `antetitulo_en`, `subtitulo_en`, `mi_nota_en` y `nota_rota_en` del CSV. Si una está vacía, se muestra la española.
+
+## Google (SEO)
+
+La página ya lleva título, descripción, vista previa para redes, datos estructurados de quién eres y la lista completa de piezas en el propio HTML, para que Google la lea.
+
+Para que Google la encuentre antes:
+
+1. Entra en **Google Search Console** (search.google.com/search-console) y añade la propiedad de tipo «Prefijo de URL» con `https://saraibelled.github.io/porfolio/`.
+2. Para verificarla, elige «Etiqueta HTML», copia la línea `<meta name="google-site-verification" …>` y pásamela: la meto en la página.
+3. En **Sitemaps**, envía `sitemap.xml`.
+4. En **Inspección de URL**, pega la dirección del porfolio y pulsa «Solicitar indexación».
+
+Cuando añadas piezas al CSV, la lista que lee Google se actualiza la próxima vez que se regenere la página; el mar, en cambio, las muestra al momento.
